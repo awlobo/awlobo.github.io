@@ -55,7 +55,9 @@ main {
 .name .edge, .name .line { stroke-linejoin: round; }
 .name .edge { fill: #fff; stroke: #fff; stroke-width: 15; }
 .name .line { fill: var(--ink); stroke: var(--ink); stroke-width: 5; }
-.name .shade { fill: #e3cf9f; }
+/* Same pink and yellow layers as the bolt sticker. */
+.name .back { fill: var(--yellow); }
+.name .middle { fill: #f0188a; }
 .name .face { fill: var(--paper); }
 
 .btn {
