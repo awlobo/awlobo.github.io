@@ -1,0 +1,23 @@
+{
+  "name": "awlobo.github.io",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "cv": "node scripts/cv.mjs"
+  },
+  "dependencies": {
+    "@fontsource/architects-daughter": "^5.3.1",
+    "@fontsource/atkinson-hyperlegible": "^5.3.1",
+    "@fontsource/bungee": "^5.3.1",
+    "@fontsource/cinzel-decorative": "^5.3.1",
+    "@fontsource/sedgwick-ave-display": "^5.3.1"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}

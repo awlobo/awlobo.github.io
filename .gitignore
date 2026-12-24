@@ -1,12 +1,3 @@
-_site
-.sass-cache
-.jekyll-cache
-.jekyll-metadata
-vendor
-gems/
-specifications/
-extensions/
-cache/
-build_info/
-bin/
-.bundle/
+node_modules/
+dist/
+cv/
