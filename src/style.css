@@ -23,7 +23,14 @@ body {
   position: relative;
   margin: 0;
   overflow-x: clip;
-  background: var(--blue);
+  /* A cutting mat: a line every 24px and a darker one every 120px. The lines only darken
+     the blue, so text contrast never drops. */
+  background:
+    linear-gradient(rgb(0 0 40 / .12) 1px, transparent 1px) 0 0 / 120px 120px,
+    linear-gradient(90deg, rgb(0 0 40 / .12) 1px, transparent 1px) 0 0 / 120px 120px,
+    linear-gradient(rgb(0 0 40 / .054) 1px, transparent 1px) 0 0 / 24px 24px,
+    linear-gradient(90deg, rgb(0 0 40 / .054) 1px, transparent 1px) 0 0 / 24px 24px,
+    var(--blue);
   color: #fff;
   font: 1.125rem/1.45 "Atkinson Hyperlegible", system-ui, sans-serif;
   text-align: center;
