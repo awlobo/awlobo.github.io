@@ -14,10 +14,14 @@ function element<K extends keyof HTMLElementTagNameMap>(tag: K, props: Partial<H
 // always as tall as the longest one and nothing moves when the selection changes.
 function description(project: Project) {
   const card = element("div", {});
+  const footer = element("div", { className: "footer" });
+  const links = element("div", { className: "links" });
+  links.append(...project.links.map(({ label, href }) => element("a", { className: "btn", textContent: label, href })));
+  footer.append(element("p", { className: "details", textContent: project.details.join(" · ") }), links);
   card.append(
     element("h3", { textContent: project.name }),
     element("p", { textContent: project.text }),
-    ...project.links.map(({ label, href }) => element("a", { className: "btn", textContent: label, href })),
+    footer,
   );
   return card;
 }

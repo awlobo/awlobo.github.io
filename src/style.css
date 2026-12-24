@@ -188,10 +188,17 @@ h2::before, h2::after { content: ""; flex: 1; border-top: 5px dashed #fff; }
   color: var(--ink);
   overflow-wrap: anywhere;
 }
-#project-panel { position: relative; display: grid; align-content: center; min-height: 9rem; }
-#project-panel > div { grid-area: 1 / 1; min-width: 0; }
+/* The extra space on the left keeps the text clear of the flame. */
+#project-panel { position: relative; display: grid; padding: 1.4rem 1.6rem 1.3rem 3rem; text-align: left; }
+#project-panel > div { grid-area: 1 / 1; min-width: 0; display: flex; flex-direction: column; }
 #project-panel h3 { margin: 0; font-size: min(1.5rem, 7vw); }
 .card p { margin: .4rem 0; font-size: 1.3rem; }
+.footer { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; margin-top: auto; padding-top: .5rem; }
+.links { display: flex; flex-wrap: wrap; gap: .4rem; margin-left: auto; }
+.links .btn { margin: 0; }
+/* The first link is the main one, the rest are outlined. */
+.links .btn + .btn { border: var(--line); background: none; color: var(--ink); }
+.card .details { margin: 0; color: #5a524b; font-size: 1rem; }
 
 /* Small draggable stickers, hanging off the corners of a box. */
 .extra {
@@ -211,6 +218,7 @@ h2::before, h2::after { content: ""; flex: 1; border-top: 5px dashed #fff; }
 .extra.code { top: -1.6rem; right: -2.2rem; height: 4.4rem; rotate: 10deg; }
 .fern { bottom: -2.6rem; right: -1.6rem; rotate: 8deg; }
 @media (width < 48rem) {
+  #project-panel { padding-left: 1.4rem; }
   .extra { height: 4rem; }
   .extra.code { right: -.7rem; height: 3.2rem; }
   .bolt, .fern { right: -.7rem; }
