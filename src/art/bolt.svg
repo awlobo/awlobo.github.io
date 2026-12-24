@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="88" viewBox="-8 -12 90 110">
+  <defs>
+    <path id="bolt" d="M34 0L4 46H26L16 86L58 32H34L48 0Z"/>
+    <g id="layers" stroke-linejoin="round">
+      <use href="#bolt" transform="rotate(12 16 86)"/>
+      <use href="#bolt" transform="rotate(6 16 86)"/>
+      <use href="#bolt"/>
+    </g>
+  </defs>
+  <use href="#layers" fill="#fff" stroke="#fff" stroke-width="22.5"/>
+  <use href="#layers" fill="#14110f" stroke="#14110f" stroke-width="7.5"/>
+  <use href="#bolt" transform="rotate(12 16 86)" fill="#ffe033"/>
+  <use href="#bolt" transform="rotate(6 16 86)" fill="#f0188a"/>
+  <use href="#bolt" fill="#1fa8f0"/>
+</svg>

@@ -13,9 +13,18 @@
   <body>
     <main>
       <div class="me">
-        <h1 class="hello">
-          <span class="top"><b>HELLO</b> my name is</span>
-          <span class="tag">Andrea Lobo</span>
+        <h1 class="name">
+          <svg viewBox="0 0 280 150" role="img" aria-label="Andrea Lobo">
+            <defs>
+              <text id="name" x="140" y="62" font-size="54" text-anchor="middle"><tspan>Andrea</tspan><tspan x="140" dy="56">Lobo</tspan></text>
+              <clipPath id="name-clip"><use href="#name" /></clipPath>
+            </defs>
+            <rect class="edge" x="85" y="45" width="110" height="50" />
+            <use class="edge" href="#name" />
+            <use class="line" href="#name" />
+            <use class="shade" href="#name" />
+            <g clip-path="url(#name-clip)"><use class="face" href="#name" y="-3.5" /></g>
+          </svg>
         </h1>
         <p class="intro">Software developer in Madrid, at Pix4D. In my spare time I build small web things.</p>
         <!-- Icons: Font Awesome Free 6.7.2, https://fontawesome.com/license/free (CC BY 4.0) -->
@@ -35,7 +44,7 @@
       <section class="projects" aria-labelledby="projects-title">
         <h2 id="projects-title">PROJECTS</h2>
         <div id="project-list" role="group" aria-labelledby="projects-title"></div>
-        <div id="project-panel" aria-live="polite"></div>
+        <div id="project-panel" class="card" aria-live="polite"></div>
         <noscript>
           <p><a class="btn" href="/gattarot/">Gattarot</a> <a class="btn" href="/cyanovert/">Cyanovert</a></p>
         </noscript>

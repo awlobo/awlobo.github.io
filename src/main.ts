@@ -1,3 +1,6 @@
+import bolt from "./art/bolt.svg";
+import flame from "./art/flame.svg";
+import { stickOn } from "./extras";
 import { projects, type Project } from "./projects";
 
 const list = document.querySelector<HTMLElement>("#project-list")!;
@@ -41,3 +44,5 @@ select(entries[0]);
 
 const email = document.querySelector<HTMLAnchorElement>("#email")!;
 email.href = `mailto:${email.dataset.user}@${email.dataset.domain}`;
+
+stickOn(panel, { bolt, flame });

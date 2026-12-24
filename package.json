@@ -13,8 +13,7 @@
     "@fontsource/architects-daughter": "^5.3.1",
     "@fontsource/atkinson-hyperlegible": "^5.3.1",
     "@fontsource/bungee": "^5.3.1",
-    "@fontsource/cinzel-decorative": "^5.3.1",
-    "@fontsource/sedgwick-ave-display": "^5.3.1"
+    "@fontsource/cinzel-decorative": "^5.3.1"
   },
   "devDependencies": {
     "typescript": "^7.1.2",

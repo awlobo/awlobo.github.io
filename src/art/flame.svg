@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="78" height="90" viewBox="-12 -12 97 112">
+  <defs>
+    <path id="flame" d="M32 0C36 20 60 30 60 56C60 76 46 88 30 88C14 88 0 76 0 58C0 44 8 36 12 24C18 30 20 34 21 40C30 30 34 16 32 0Z"/>
+    <g id="layers" stroke-linejoin="round">
+      <use href="#flame" transform="translate(3) rotate(8 30 88)"/>
+      <use href="#flame" transform="translate(1.5) rotate(4 30 88)"/>
+      <use href="#flame"/>
+    </g>
+  </defs>
+  <use href="#layers" fill="#fff" stroke="#fff" stroke-width="22.5"/>
+  <use href="#layers" fill="#14110f" stroke="#14110f" stroke-width="7.5"/>
+  <use href="#flame" transform="translate(3) rotate(8 30 88)" fill="#ffe033"/>
+  <use href="#flame" transform="translate(1.5) rotate(4 30 88)" fill="#f0188a"/>
+  <use href="#flame" fill="#ff6a1a"/>
+  <path d="M31 46C34 56 44 60 44 70C44 80 38 84 31 84C23 84 17 79 17 70C17 61 28 58 31 46Z" fill="#ffe033"/>
+</svg>
